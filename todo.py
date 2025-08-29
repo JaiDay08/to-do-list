@@ -13,9 +13,11 @@ def view_tasks():
         print( f" {i}. {tasks}")
 
 
-
-
 # Step 4: Delete a task
+def delete_task(task): 
+    task = tasks.pop(task)
+    print (f"Deleted: {task}")
+
 
 
 # Step 5: Mark task complete
@@ -29,6 +31,7 @@ if __name__ == "__main__":
     add_task("Finish Cyber 201 assignment")
     add_task("Push code to GitHub")
     view_tasks()
+    delete_task(0)
 #   mark_complete(0)
     view_tasks()
 #   save_tasks()
